@@ -24,9 +24,8 @@ Saraff.Twain.DS is the skillful class library which allows you to design drivers
 * [release:627371](release_627371) **(NEW. 22.09.2016)** ([TWAIN Certified Driver](https://resource.twain.org/twain-certified-drivers/entry/1536/))
 
 [[content/Home_Saraff.Twain.DS.Screen.jpg]]
-**Figure 1 - Saraff.Twain.DS.Screen on Windows 10 x64**
 
-_If you notice an error, please let me know about it._
+**Figure 1 - Saraff.Twain.DS.Screen on Windows 10 x64**
 
 # TWAIN Specification 
 Saraff.Twain.DS implements [TWAIN 2.3 Specification](http://twain.org/scanner-application-developers/specification-and-tools.html). Explanation of [specification](http://twain.org/scanner-application-developers/specification-and-tools.html) is not the purpose of this project. Here will be explained features of the implementation of TWAIN specification.
@@ -78,3 +77,4 @@ Saraff.Twain.DS implements [TWAIN 2.3 Specification](http://twain.org/scanner-ap
 	* [Tree of directories](Tree-of-directories)
 	* [How create a Windows Installer package (msi)](How-create-a-Windows-Installer-package-(msi))
 
+_If you notice an error, please let me know about it._
