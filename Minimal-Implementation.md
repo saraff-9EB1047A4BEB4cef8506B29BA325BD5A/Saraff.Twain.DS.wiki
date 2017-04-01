@@ -22,9 +22,9 @@ Because in our example uses the fixed values of the capabilities, we set them ma
 /// Initializes a new instance of the <see cref="SampleDataSource"/> class.
 /// </summary>
 public SampleDataSource() {
-    this[TwCap.XResolution].Value=new float[]() { 96f };
+    this[TwCap.XResolution].Value=new float[] { 96f };
     this[TwCap.XResolution].Value=(DefaultValue<float>)96f;
-    this[TwCap.YResolution].Value=new float[]() { 96f };
+    this[TwCap.YResolution].Value=new float[] { 96f };
     this[TwCap.YResolution].Value=(DefaultValue<float>)96f;
 }
 ```
