@@ -75,7 +75,7 @@ Instead of using the above attributes **you can override DataSource.OnCapability
 protected override void OnCapabilityValueNeeded(CapabilityEventArgs e) {
     // ...
     for(var _cap = e.Capability.CapabilityInfo.Capability; this._Handlers.ContainsKey(_cap);) {
-        this._Handlers[_cap](_cap)(e.Capability);
+        this._Handlers[_cap](e.Capability);
         break;
     }
 
