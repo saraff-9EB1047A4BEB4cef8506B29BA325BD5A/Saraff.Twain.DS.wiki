@@ -8,5 +8,5 @@ Every Source is required to have a single entry point called DS_Entry.
 The DataSourceServices controls the TWAIN session (It returns the identity structure for the Source; Opens the Source for operation; Closes the Source so it can be unloaded from memory; Returns the current Condition Code for the specified Source).
 
 [[content/The Structure of a Source_ds-structure.jpg]]
-[Download Full Size Image](content/The Structure of a Source_ds-structure.jpg)
+[[Download Full Size Image | content/The Structure of a Source_ds-structure.jpg]]
 
