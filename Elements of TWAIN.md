@@ -5,5 +5,5 @@ communication between software applications and image acquisition devices (the D
 * **Source Manager software**. This software manages the interactions between the application and the Source. This code is provided in the TWAIN Developer’s Toolkit and should be shipped for free with each TWAIN application and Source.
 * **Source software**. This software controls the image acquisition device and is written by the device developer to comply with TWAIN specifications. Traditional device drivers are now included with the Source software and do not need to be shipped by applications.
 [[content/Elements of TWAIN_twain-elements.jpg]]
-[[Download Full Size Image | Elements of TWAIN_twain-elements.jpg]]
+[[Download Full Size Image | content/Elements of TWAIN_twain-elements.jpg]]
 
