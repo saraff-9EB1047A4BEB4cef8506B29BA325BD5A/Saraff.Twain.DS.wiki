@@ -4,7 +4,7 @@
 * The **XferEnvironment** provide information about current transfer environment (Information about the current image that has just been transferred; Number of transfers the Source is ready to supply to the application, upon demand; Buffer size for a memory transfer mode; File name and format for a file transfer mode).
 * The **DataSourceCapability** provide basic functionality for a capabilities classes.
 [[content/The framework of a Source_ds-structure2.jpg]]
-[Download Full Size Image](content/The framework of a Source_ds-structure2.jpg)
+[[Download Full Size Image | content/The framework of a Source_ds-structure2.jpg]]
 
 [[content/The framework of a Source_ds-classes.jpg]]
-[Download Full Size Image](content/The framework of a Source_ds-classes.jpg)
+[[Download Full Size Image | content/The framework of a Source_ds-classes.jpg]]
