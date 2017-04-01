@@ -9,7 +9,7 @@
 ```
 * **SupportedGroupsAttribute** - Define a Supported Groups for a Data Source
 ```c#
-[SupportedGroups(TwDG.Image]
+[SupportedGroups(TwDG.Image)]
 public abstract class ImageDataSource:DataSource {
 ```
 
