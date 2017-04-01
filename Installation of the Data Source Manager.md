@@ -5,5 +5,6 @@ Applications that wish to use access the Data Source Manager, must install it th
 
 The TWAIN DSM is a shared library named TWAINDSM.DLL. There is a 32-bit and a 64-bit version of this file. TWAINDSM.DLL is installed in the Windows System directory (normally C:\Windows\System32). If installing the 32-bit file on a 64-bit system, it needs to end up in the WOW64 System directory (normally C:\Windows\SysWow64). By including the TWAIN DSM merge module in the application installer, the DSM is installed in the correct location.
 [[content/Installation of the Data Source Manager_twain-32-64.jpg]]
+
 [[Download Full Size Image | content/Installation of the Data Source Manager_twain-32-64.jpg]]
 
