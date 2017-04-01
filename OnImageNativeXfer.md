@@ -79,12 +79,12 @@ public abstract class BitmapDataSource:ImageDataSource {
 
         this.XferEnvironment.ImageInfo=new ImageInfo {
             BitsPerPixel=(short)Image.GetPixelFormatSize(this._currentImage.PixelFormat),
-            BitsPerSample=new Dictionary<PixelFormat, short[]()> {
-                {PixelFormat.Format1bppIndexed,new short[]() { 1 }},
-                {PixelFormat.Format4bppIndexed,new short[]() { 4 }},
-                {PixelFormat.Format8bppIndexed,new short[]() { 8 }},
-                {PixelFormat.Format24bppRgb,new short[]() { 8, 8, 8 }},
-                {PixelFormat.Format48bppRgb,new short[]() { 16, 16, 16 }}}[this._currentImage.PixelFormat],
+            BitsPerSample=new Dictionary<PixelFormat, short[]> {
+                {PixelFormat.Format1bppIndexed,new short[] { 1 }},
+                {PixelFormat.Format4bppIndexed,new short[] { 4 }},
+                {PixelFormat.Format8bppIndexed,new short[] { 8 }},
+                {PixelFormat.Format24bppRgb,new short[] { 8, 8, 8 }},
+                {PixelFormat.Format48bppRgb,new short[] { 16, 16, 16 }}}[this._currentImage.PixelFormat],
             Compression=TwCompression.None,
             ImageLength=this._currentImage.Height,
             ImageWidth=this._currentImage.Width,
