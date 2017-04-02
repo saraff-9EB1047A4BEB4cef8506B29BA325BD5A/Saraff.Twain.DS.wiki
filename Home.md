@@ -21,7 +21,7 @@ Saraff.Twain.DS is the skillful class library which allows you to design drivers
 [NuGet package](https://www.nuget.org/packages/Saraff.Twain.DS/) is available.
 
 **Samples:** 
-* [release:627371](release_627371) **(NEW. 22.09.2016)** ([TWAIN Certified Driver](https://resource.twain.org/twain-certified-drivers/entry/1536/))
+* [[Saraff.Twain.DS.Screen | content/Saraff.Twain.DS.Screen.zip]] **(NEW. 22.09.2016)** ([TWAIN Certified Driver](https://resource.twain.org/twain-certified-drivers/entry/1536/))
 
 [[content/Home_Saraff.Twain.DS.Screen.jpg]]
 
