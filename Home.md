@@ -12,7 +12,7 @@ Saraff.Twain.DS is the skillful class library which allows you to design drivers
 ## Supported frameworks:
 * **CLR v4.0**: .net 4.0 / 4.5 / 4.6
 ## System requirements:
-*.NET Framework
+* .NET Framework
 ## Supported platforms:
 * Windows 2003 / Vista / 2008 / 7 / 8 / 10, 32-bit / 64-bit
 
