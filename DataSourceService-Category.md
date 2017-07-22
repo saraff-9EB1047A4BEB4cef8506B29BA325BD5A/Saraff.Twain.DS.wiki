@@ -24,6 +24,7 @@ internal sealed class _IdentityProvider:IIdentityProvider {
     }
 }
 ```
+If a IdentityProvider property don't set that will uses default identity provider.
 * **SupportedGroupsAttribute** - Define a Supported Groups for a Data Source
 ```c#
 [SupportedGroups(TwDG.Image)]
